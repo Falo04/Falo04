@@ -11,12 +11,12 @@
 `React` · `Tanstack` · `TypeScript` · `Tailwind`
 
 **Infra & Tools**  
-`Docker` · `PostgreSQL` · `Nats`
+`Docker` · `PostgreSQL` · `Kubernetes`
 
 ---
 
 **Interests**  
-Web applications, homelabs, and building reliable software.
+Web applications and homelabs.
 
 **Currently**  
 
